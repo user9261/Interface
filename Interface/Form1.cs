@@ -1,4 +1,4 @@
-namespace PolymorphismSamples
+namespace Interface
 {
     public partial class FormCookie : Form
     {

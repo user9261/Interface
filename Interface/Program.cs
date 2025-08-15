@@ -1,4 +1,6 @@
-namespace PolymorphismSamples
+using Interface;
+
+namespace Interfaces
 {
     internal static class Program
     {

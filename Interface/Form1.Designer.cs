@@ -1,4 +1,4 @@
-﻿namespace PolymorphismSamples
+﻿namespace Interface
 {
     partial class FormCookie
     {
@@ -92,11 +92,11 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(25, 25);
+            label1.Location = new Point(25, 19);
             label1.Name = "label1";
-            label1.Size = new Size(96, 20);
+            label1.Size = new Size(93, 20);
             label1.TabIndex = 5;
-            label1.Text = "ポリモーフィズム";
+            label1.Text = "インターフェイス";
             // 
             // FormCookie
             // 
